@@ -1,3 +1,4 @@
 # Build outputs, never committed.
 dist/
 .DS_Store
+node_modules/
